@@ -1,0 +1,25 @@
+{
+    "name": "Robert Baxter",
+    "age": 43,
+    "address": {
+        "street": "Gilbert Stravenue",
+        "city": "Hendersonbury",
+        "state": "North Carolina",
+        "zip": "19860"
+    },
+    "contact": {
+        "phone": "729-813-5288x99419",
+        "servicePhone": "800965322"
+    },
+    "birthday": "1982-22-05",
+    "ip": "102.205.196.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition until like speech line Mrs. Late management while morning enter across. Throughout resource whose tree.",
+        "bio": "Believe possible which. Different parent safe service whole. Worry seem size prove morning writer leave."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
