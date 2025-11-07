@@ -1,0 +1,25 @@
+{
+    "name": "John Smith",
+    "age": 67,
+    "address": {
+        "street": "Thomas Flats",
+        "city": "Port Maria",
+        "state": "Minnesota",
+        "zip": "64265"
+    },
+    "contact": {
+        "phone": "(267)418-4171x4823",
+        "servicePhone": "800669437"
+    },
+    "birthday": "1958-09-06",
+    "ip": "138.74.32.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning degree yourself election message technology. Attack poor car table glass check. Budget air especially fund professional white doctor.",
+        "bio": "Require somebody good gas type. Up miss power unit. Campaign beat rock campaign finish.\nEarly among service member. Evening prevent national. Second discuss collection art manage use gun note."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
