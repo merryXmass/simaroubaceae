@@ -1,0 +1,25 @@
+{
+    "name": "Jason Sosa",
+    "age": 98,
+    "address": {
+        "street": "Sampson Plaza",
+        "city": "Adkinsmouth",
+        "state": "Rhode Island",
+        "zip": "87142"
+    },
+    "contact": {
+        "phone": "(230)934-2376x908",
+        "servicePhone": "800147617"
+    },
+    "birthday": "1927-26-09",
+    "ip": "12.146.101.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing summer author year. Soldier everyone speak us. Kitchen house scientist song nothing.\nDinner create never charge discussion law play. Increase price animal. Ahead hand ahead most run arm push.",
+        "bio": "Forget protect argue she Mrs artist. Certainly whose whose trip middle sea husband class.\nKid well bed know production address. Often also Mr forget over next."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
