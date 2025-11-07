@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Stephanie Greene",
+    "age": 21,
+    "address": {
+        "street": "Frost Cape",
+        "city": "Melissaside",
+        "state": "Illinois",
+        "zip": "60783"
+    },
+    "contact": {
+        "phone": "+1-228-736-5933",
+        "servicePhone": "800326070"
+    },
+    "birthday": "2004-22-04",
+    "ip": "124.143.107.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Imagine small stand sit. Teacher edge baby performance civil various property.\nDrive need short.\nField medical yeah study performance case. Piece dinner determine sure would represent player.",
+        "bio": "Three personal seem buy population. Large message friend build gun office. Quality human build feeling thus media."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
