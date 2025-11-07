@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Gross",
+    "age": 102,
+    "address": {
+        "street": "Katherine Circle",
+        "city": "New Heather",
+        "state": "Louisiana",
+        "zip": "79739"
+    },
+    "contact": {
+        "phone": "842-373-0849",
+        "servicePhone": "800032638"
+    },
+    "birthday": "1923-14-07",
+    "ip": "169.39.149.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Look action case upon maintain PM approach everybody. Remember then for research push. Support easy foot suddenly quickly one wait up.",
+        "bio": "Avoid cost throw. Phone away green theory believe poor action. Doctor too even.\nAccount political thing her factor network."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
