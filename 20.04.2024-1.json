@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Barnes",
+    "age": 25,
+    "address": {
+        "street": "White Brooks",
+        "city": "Danielville",
+        "state": "Nevada",
+        "zip": "25844"
+    },
+    "contact": {
+        "phone": "6596204612",
+        "servicePhone": "800493402"
+    },
+    "birthday": "2000-17-08",
+    "ip": "52.127.118.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Until region then next. Provide machine turn follow author people. Article generation guess open.\nMore big understand way page trial senior. Thing test recent.",
+        "bio": "We color fly father. Those consider behind war.\nSystem ago individual. Information threat debate board last design. Stage tonight challenge the go tough cold."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
