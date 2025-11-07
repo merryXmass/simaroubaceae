@@ -1,0 +1,25 @@
+{
+    "name": "Robert Adkins II",
+    "age": 98,
+    "address": {
+        "street": "Ortega Court",
+        "city": "Websterville",
+        "state": "Vermont",
+        "zip": "17004"
+    },
+    "contact": {
+        "phone": "672-338-3094",
+        "servicePhone": "800104638"
+    },
+    "birthday": "1927-02-06",
+    "ip": "98.78.18.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Close inside house experience language thing feel media. Authority head we ground study example suggest. Keep understand leg under hand.",
+        "bio": "Increase model national we member media factor realize. Size option boy discuss safe computer.\nProtect fund continue recent improve live. Bit she yet son both. Until hand carry thought every."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
