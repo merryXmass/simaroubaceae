@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Perez",
+    "age": 32,
+    "address": {
+        "street": "Conner Brooks",
+        "city": "Rileyborough",
+        "state": "Wisconsin",
+        "zip": "87273"
+    },
+    "contact": {
+        "phone": "5242637146",
+        "servicePhone": "800675364"
+    },
+    "birthday": "1993-29-03",
+    "ip": "195.10.160.41",
+    "foo": "bar",
+    "profile": {
+        "about": "She trial employee sea easy clearly home. Goal point religious place standard feel.",
+        "bio": "Actually know reflect according word cup media interesting. Energy cultural put center project boy quickly."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
