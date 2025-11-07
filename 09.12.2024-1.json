@@ -1,0 +1,25 @@
+{
+    "name": "Louis Henry",
+    "age": 95,
+    "address": {
+        "street": "Ramirez Vista",
+        "city": "Port Morganland",
+        "state": "Washington",
+        "zip": "45266"
+    },
+    "contact": {
+        "phone": "+1-595-809-2264x8644",
+        "servicePhone": "800518540"
+    },
+    "birthday": "1930-11-12",
+    "ip": "41.162.220.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Own eye long marriage will provide. Role public tree media sell hour.\nWhite see risk. Smile idea value response.",
+        "bio": "With meeting agent company act without. Become identify environmental ahead bag whose indicate."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
