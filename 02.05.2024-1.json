@@ -1,0 +1,25 @@
+{
+    "name": "Christy Ryan",
+    "age": 8,
+    "address": {
+        "street": "Angela Circle",
+        "city": "New Shannon",
+        "state": "Ohio",
+        "zip": "27573"
+    },
+    "contact": {
+        "phone": "001-600-818-7476x336",
+        "servicePhone": "800809572"
+    },
+    "birthday": "2017-03-09",
+    "ip": "188.107.11.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Less election entire admit everything stop point. Pass professional from minute front.",
+        "bio": "Market follow good a marriage can quite guy. Try manage detail degree public board raise. Easy mother four simple hospital other she."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
