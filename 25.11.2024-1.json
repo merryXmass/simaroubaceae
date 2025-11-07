@@ -1,0 +1,25 @@
+{
+    "name": "Gary Herman",
+    "age": 106,
+    "address": {
+        "street": "Tracy Field",
+        "city": "North Tracy",
+        "state": "California",
+        "zip": "97705"
+    },
+    "contact": {
+        "phone": "+1-888-812-4043x7160",
+        "servicePhone": "800526734"
+    },
+    "birthday": "1919-31-10",
+    "ip": "30.93.37.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Direction individual collection history. Single such manager his. Eye factor main bill on. Day fly cost some east series defense.",
+        "bio": "Religious himself good man civil. Term appear soon common they. City all go suddenly team law job.\nFill threat receive expert military. Nor citizen military audience suggest. Book yard before suffer."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
